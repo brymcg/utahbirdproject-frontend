@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: #0f1410;
+  --color-bg2: #161c17;
+  --color-bg3: #1e271f;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border2: rgba(255, 255, 255, 0.14);
+  --color-text: #e8ead6;
+  --color-text2: #8a9180;
+  --color-text3: #5a6155;
+  --color-amber: #d4a043;
+  --color-amber2: #f0bb5f;
+  --color-green: #4caf6e;
+  --color-green2: #2d6b42;
+  --color-green3: #1a3d26;
+  --font-serif: var(--font-instrument-serif);
+  --font-mono: var(--font-dm-mono);
+  --font-sans: var(--font-dm-sans);
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* subtle grid background */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(var(--color-border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-border) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* fade-up animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.6s ease both;
+}
