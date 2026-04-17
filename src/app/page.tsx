@@ -95,7 +95,7 @@ export default function Home() {
           className="font-serif text-[clamp(42px,7vw,72px)] leading-[1.05] text-text mb-6 font-normal animate-fade-up"
           style={{ animationDelay: "0.12s" }}
         >
-          We built a<br />
+          We&apos;re building a<br />
           <em className="text-amber italic">wildlife station</em>
           <br />
           from scratch.
@@ -232,9 +232,9 @@ export default function Home() {
           {/* Personal connection */}
           <div className="p-6 border-b border-border">
             <p className="text-text2 leading-relaxed">
-              Dad visited Cornell twice — walked through the Lab of Ornithology, saw where the research
-              happens. Years later, our backyard station runs on two things Cornell built and gave away
-              to the world: <span className="text-text font-medium">BirdNET</span> and{" "}
+              Dad has two degrees from Cornell — spent years walking past the Lab of Ornithology, where
+              the research happens. Now our backyard station runs on two things Cornell built and gave
+              away to the world: <span className="text-text font-medium">BirdNET</span> and{" "}
               <span className="text-text font-medium">eBird</span>. Full circle.
             </p>
           </div>
