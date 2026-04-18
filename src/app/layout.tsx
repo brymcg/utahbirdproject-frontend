@@ -25,10 +25,30 @@ const dmSans = DM_Sans({
   display: "swap",
 });
 
+const siteUrl = "https://utahbirdproject.com";
+const siteDescription =
+  "An AI-powered backyard wildlife monitoring station built by a dad and his kids in Salt Lake City, Utah.";
+
 export const metadata: Metadata = {
-  title: "Utah Bird Project — McGowan Family",
-  description:
-    "An AI-powered backyard wildlife monitoring station built by a dad and his kids in Salt Lake City, Utah.",
+  metadataBase: new URL(siteUrl),
+  title: {
+    default: "Utah Bird Project",
+    template: "%s — Utah Bird Project",
+  },
+  description: siteDescription,
+  applicationName: "Utah Bird Project",
+  openGraph: {
+    title: "Utah Bird Project",
+    description: siteDescription,
+    url: siteUrl,
+    siteName: "Utah Bird Project",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Utah Bird Project",
+    description: siteDescription,
+  },
 };
 
 export default function RootLayout({
